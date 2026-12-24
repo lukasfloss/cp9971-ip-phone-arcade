@@ -1,0 +1,12 @@
+service arcade
+{
+    type            = UNLISTED
+    socket_type     = stream
+    protocol        = tcp
+    wait            = no
+    user            = root
+    bind            = 127.0.0.1
+    port            = 8096
+    server          = /mnt/flash2/arcade/run-xml
+    disable         = no
+}

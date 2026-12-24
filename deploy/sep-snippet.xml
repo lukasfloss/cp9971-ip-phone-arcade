@@ -1,0 +1,14 @@
+<!--
+  Add this <phoneServices> block inside <device> in your phone's SEP<MAC>.cnf.xml
+  to expose CP-9971 Arcade under Applications -> CP-9971 Arcade.
+  Runs 100% locally via loopback xinetd (127.0.0.1:8096) with no external server.
+-->
+<phoneServices useHTTPS="false">
+  <provisioning>2</provisioning>
+  <phoneService type="0" category="0">
+    <name>CP-9971 Arcade</name>
+    <url>http://127.0.0.1:8096/hub</url>
+    <vendor>Local</vendor>
+    <version>1.0</version>
+  </phoneService>
+</phoneServices>

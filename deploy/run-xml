@@ -1,0 +1,3 @@
+#!/bin/sh
+cd /mnt/flash2/arcade || exit 1
+exec ./arcade --xml
