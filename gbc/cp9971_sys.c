@@ -420,7 +420,7 @@ static void draw_chrome(void) {
     draw_rect(78, 24, 2, 432, 0x263954);
     draw_rect(560, 24, 2, 432, 0x263954);
 
-    // Bottom key legend (two-handed gamepad layout: D-Pad left, keypad right)
+    // Bottom key legend (two-handed layout: numeric keypad left, D-Pad right)
     draw_text(56, 463, "DPAD=PAD  6/OK=A  4/BACK=B  9=START  7=SEL  1=LOAD  #=SAVE  *=MENU", 1, 0x94afc8);
 }
 
@@ -681,12 +681,12 @@ void ev_poll(int wait) {
         int down = (ev[i].value != 0);
         int edge = (ev[i].value == 1);
         switch (ev[i].code) {
-        // Left hand: physical D-pad (no conflict with right-hand keypad A/B)
+        // Right hand: physical D-pad (no conflict with left-hand keypad A/B)
         case 0x220:             pad_set(PAD_UP, down); break;
         case 0x222:             pad_set(PAD_DOWN, down); break;
         case 0x223:             pad_set(PAD_LEFT, down); break;
         case 0x224:             pad_set(PAD_RIGHT, down); break;
-        // Right hand (and center/back): ergonomic Game Boy layout (B left = 4/Back, A right = 6/5/OK)
+        // Left-hand keypad (and OK/Back): Game Boy layout (B = 4/Back, A = 6/5/OK)
         case 0x221: case 0x206: case 0x207: pad_set(PAD_A, down); break;
         case 0x205: case 0x20d:             pad_set(PAD_B, down); break;
         case 0x20a:             pad_set(PAD_START, down); break;

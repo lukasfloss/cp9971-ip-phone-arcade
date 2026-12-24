@@ -52,7 +52,7 @@ Before building or installing CP-9971 IP-Phone Arcade, make sure you meet both t
 
 ## Unified Two-Handed Controls
 
-Left hand on the physical **D-Pad**, right hand on the **numeric keypad**:
+Left hand on the **numeric keypad**, right hand on the physical **D-Pad**:
 
 | Key | Arcade & Built-in Games | Settings (`#`) | Game Boy / GBC |
 |---|---|---|---|
